@@ -308,10 +308,10 @@
   function paint() {
     // dark, blue-grey, desaturated
     dctx.clearRect(0, 0, W, H);
-    dctx.filter = 'grayscale(.55) brightness(.42) contrast(1.05)';
+    dctx.filter = 'grayscale(.5) brightness(.58) contrast(1.02)';
     C.cover(dctx, img, W, H, 1.02);
     dctx.filter = 'none';
-    dctx.fillStyle = 'rgba(8,14,22,.55)';
+    dctx.fillStyle = 'rgba(10,16,24,.38)';
     dctx.fillRect(0, 0, W, H);
 
     // bright, warm
@@ -485,4 +485,4 @@
 })();
 </script>
 </body>
-</html>
+      </html>
